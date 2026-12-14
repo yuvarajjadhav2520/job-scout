@@ -1,0 +1,24 @@
+Asha Verma
+Phone: +91 98765 43210 | Email: asha.verma@example.com
+Address: Flat 12, Shanti Apartments, MG Road, Pune 411001
+
+EDUCATION
+B.Tech in Computer Science and Engineering, 3rd year (2024-2028)
+Example Institute of Technology, Pune. CGPA 8.4 / 10
+
+SKILLS
+Python, Java, SQL, JavaScript, React, Node.js, PostgreSQL, Git, Docker (basics), Linux
+
+PROJECTS
+BusBuddy: campus bus tracker. React front end, Node.js and PostgreSQL back end. Used by about 400 students every week.
+Resume Parser: a Python tool that reads PDF resumes and pulls out skills using spaCy. 92% accuracy on 150 test resumes.
+Hostel Mess Feedback Bot: a Telegram bot in Python used by 3 hostels to rate meals.
+
+EXPERIENCE
+Teaching assistant, Data Structures lab (Aug 2026 to now). Helped 60 second-year students debug Java programs.
+
+ACHIEVEMENTS
+Top 10 of 180 teams, institute round of Smart India Hackathon 2026.
+2 merged pull requests in an open-source Python command-line tool.
+
+(This is a made-up sample resume for testing.)

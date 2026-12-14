@@ -1,0 +1,24 @@
+// Settings for Cloudflare. Everything here works on the free plan with no card.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "job-scout",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+
+  // MODEL: Workers AI (10,000 free neurons a day).
+  "ai": { "binding": "AI" },
+
+  // MEMORY: one Durable Object with a private SQLite database.
+  // SQLite-backed Durable Objects are the kind the free plan allows.
+  "durable_objects": {
+    "bindings": [{ "name": "AGENT", "class_name": "JobScoutAgent" }]
+  },
+  "exports": {
+    "JobScoutAgent": { "type": "durable-object", "storage": "sqlite" }
+  },
+
+  // TRIGGER: every day at 02:30 UTC, which is 8:00 am India time.
+  "triggers": { "crons": ["30 2 * * *"] }
+}
